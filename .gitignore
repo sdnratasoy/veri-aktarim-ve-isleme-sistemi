@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+backend/data/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Büyük üretilmiş veriler (gerekirse tools/generate-sample-csv.mjs ile yeniden üretilir)
+samples/*-1m.csv
+
+# Ortam ve editör
+.env
+.DS_Store
+.idea/
+*.log
